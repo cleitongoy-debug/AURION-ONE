@@ -1,0 +1,71 @@
+GUIA DO GPT WORKSPACE PARA OUTROS AGENTES DE IA
+================================================
+
+1) O QUE E O GPT WORKSPACE
+--------------------------
+O GPT Workspace e um assistente de IA independente para Google Workspace.
+- Nao e afiliado a OpenAI nem ao Google.
+- Atua como um agente que entende pedidos em linguagem natural e executa tarefas nos servicos do Google: Gmail, Drive, Docs, Sheets, Slides, Forms, Calendar, Meet, Tasks e Contacts.
+- Funciona lendo e escrevendo nos arquivos do proprio Google Drive do usuario, dentro das permissoes concedidas.
+
+2) ONDE FUNCIONA
+----------------
+O GPT Workspace esta disponivel em varios lugares:
+- Web app: https://gpt.space/app
+- Extensao do Chrome
+- Add-ons dentro do Google Docs, Sheets, Slides, Forms, Gmail, Drive e Meet
+- Google Chat
+- Formulas GPT no Google Sheets (veja a secao 3)
+- Conectores com Claude e ChatGPT
+
+3) FORMULAS GPT NO GOOGLE SHEETS
+--------------------------------
+Principais formulas e exemplos de uso (separador ; no padrao brasileiro):
+
+- =GPT: gera uma resposta de IA a partir de um comando.
+  Exemplo: =GPT("resuma este texto"; A2)
+
+- =GPT_LIST: retorna uma lista de itens, um por celula.
+  Exemplo: =GPT_LIST("liste 5 ideias de nomes para uma cafeteria"; A1)
+
+- =GPT_TABLE: gera uma tabela completa com cabecalhos.
+  Exemplo: =GPT_TABLE("tabela com 3 produtos e seus precos estimados")
+
+- =GPT_WEB: busca informacoes na web e traz a resposta.
+  Exemplo: =GPT_WEB("preco atual do dolar em reais")
+
+- =GPT_TRANSLATE: traduz um texto para outro idioma.
+  Exemplo: =GPT_TRANSLATE(A2; "portugues"; "ingles")
+
+- =GPT_FILE: le e extrai informacoes de arquivos.
+  Exemplo: =GPT_FILE("https://drive.google.com/file/d/ID_DO_ARQUIVO"; "resuma o conteudo")
+
+- =GPT_IMAGE: gera imagens a partir de uma descricao.
+  Exemplo: =GPT_IMAGE("logo minimalista de um cafe")
+
+- =GPT_COMPLETE: completa um texto iniciado.
+  Exemplo: =GPT_COMPLETE("As principais tendencias de IA em 2026 sao")
+
+- =GPT_CLASSIFY: classifica um texto em categorias.
+  Exemplo: =GPT_CLASSIFY(A2; "positivo, negativo, neutro")
+
+4) TECNICAS DE BOAS PRATICAS
+----------------------------
+Como um agente deve trabalhar com o GPT Workspace:
+
+- Delegar a tarefa ao especialista certo por tipo de arquivo: planilhas para o Sheets, documentos para o Docs, apresentacoes para o Slides, e-mails para o Gmail.
+- Dar contexto completo nas instrucoes: incluir nomes, datas, numeros e formatos desejados. Quanto mais claro o pedido, melhor o resultado.
+- Nomear arquivos e destinos exatos: indicar o nome do arquivo, a aba, o intervalo de celulas ou a pasta, em vez de dizer "aquele arquivo" ou "a planilha".
+- Usar automacoes para tarefas repetidas: o GPT Workspace pode agendar rotinas acionadas por:
+  - novos e-mails (Gmail)
+  - alteracoes em planilhas (novas linhas ou qualquer edicao)
+  - novos arquivos em uma pasta do Drive
+  - respostas de formularios
+  - eventos do calendario
+  - fim de reunioes do Meet (com transcricao)
+
+5) LIMITES
+----------
+- Nao acessa o disco local do computador (C:\), nem OneDrive, Dropbox ou iCloud: trabalha apenas com o Google Drive.
+- Paginas web sao acessadas somente para leitura (nao altera conteudo de sites).
+- Planos, precos e limites de uso estao em: https://gpt.space/app/pricing
